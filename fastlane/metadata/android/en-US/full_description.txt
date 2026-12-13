@@ -1,0 +1,9 @@
+HF Vault (by ModelNorth) lets you search, inspect, and download complete open-weight AI model repositories from Hugging Face directly to your Android storage or external exFAT USB drive—with zero terminal commands.
+
+Key Features:
+• One-Tap Full Repo Download: Pulls weights (.safetensors / .gguf), config.json, tokenizer files, and README.md together.
+• Abliterated Filter & Exact Sizes: Filter abliterated models and inspect total repository sizes before downloading.
+• Unified Process Queue: Track each model as a single process with smoothed live MB/s speed, ETA, and per-file inspection.
+• Resumable HTTP Range Downloads: Pause and resume multi-GB shards cleanly over mobile data.
+• Internal or External USB Storage: Save to Download/Models or external USB-C drives.
+• Privacy-First & 100% FOSS: No ads, no trackers, HTTPS-only, optional local HF token for gated repos.

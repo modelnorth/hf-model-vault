@@ -1,0 +1,1 @@
+Download & archive full Hugging Face model repos to internal or USB storage.

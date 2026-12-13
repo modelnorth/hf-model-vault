@@ -1,0 +1,5 @@
+Initial release:
+- Hugging Face model search, Abliterated filter, and exact repo size inspection
+- Unified per-repo download queue with live MB/s speed, ETA, and HTTP Range resume
+- Internal & external USB storage selector
+- HTTPS-only enforcement and path traversal hardening
